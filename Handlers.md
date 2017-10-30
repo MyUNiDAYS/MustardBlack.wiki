@@ -40,5 +40,4 @@ public IResult Get()
 }
 ```
 
-See `UD.Core.Web.ViewEngines.Razor.RazorViewLocator` for more on how `.cshtml`s are found.
-Note that `RazorViewLocator` still supports the now deprecated mechanism of searching for culture specific `.cshtml` filenames. This should no longer be used.
+See `MustardBlack.ViewEngines.Razor.RazorViewLocator` for more on how `.cshtml`s are found.
