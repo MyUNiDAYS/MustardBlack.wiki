@@ -16,3 +16,14 @@ RedirectResult.SeeOther("/elsewhere");
 ```C#
 new JsonResult(new { foo = "bar" });
 ```
+
+
+## Status Codes
+
+To return a non-200 status code, set it on the `IResult` you're returning. You almost never need to talk directly to `IResponse`:
+
+```C#
+var result = View("foo");
+result.StatusCode = 418;
+return result;
+```
