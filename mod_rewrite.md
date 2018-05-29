@@ -16,3 +16,21 @@ MustardBlack supported a subset of mod_rewrite syntax, providing an easy and fam
 Valid values for `[flags]` are
 
 * `nc` and/or `nocase` - makes the <pattern> case insensitive
+
+## RewriteRule
+
+`RewriteRule <pattern> <output> [flag1,flag2]`
+
+`<pattern>` is a .NET regex to match against the request_uri/path from the requested url
+`<output>` depends on the flags used, usually for a redirect this is the path or full url to redirect to
+
+Valid values for `[flags]` are
+
+* `F` and/or `forbidden` - Respond with 403 Forbidden
+* `G` and/or `gone` - Respond with 410 Gone
+* `NC` and/or `nocase` - Make the pattern regex case insensitive
+* `QSA` and/or `qsappend` - Merge the request querystring with the response/redirect querystring. Request parameters will overwrite response ones
+* `R=301` and/or `permanent` - Redirect to the `<output>` with a 301 Moved Permanently
+* `R=303` and/or `seeother` - Redirect to the `<output>` with a 303 see Other
+* `R=307` and/or `temporary` - Redirect to the `<output>` with a 307 Temporarily Moved
+* Not specifying `F`, `G`, or any of the `R` flags will result in a 302 Found
