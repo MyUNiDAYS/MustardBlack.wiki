@@ -1,6 +1,14 @@
 MustardBlack supported a subset of mod_rewrite syntax, providing an easy and familiar DSL for writing redirect rules, typically for legacy/moved paths.
 
 # Usage
+
+## Differences between mod_rewrite, isapi_rewrite and this
+
+This implementation is a subset of functionality provided by mod_rewrite and isapi_rewrite, with some different defaults:
+
+* The RewriteRule `L` flag is always on, if a RewriteRule matches, the response is issued and no more rules are evaluated for that request. This makes Chanining, Skipping and Nexting unavailable.
+* The RewriteRule `NE` flag is always on, special characters are not especially escaped
+
 ## RewriteCond
 
 `RewriteCond <test-string> <pattern> [flag1,flag2]`
@@ -34,3 +42,7 @@ Valid values for `[flags]` are
 * `R=303` and/or `seeother` - Redirect to the `<output>` with a 303 see Other
 * `R=307` and/or `temporary` - Redirect to the `<output>` with a 307 Temporarily Moved
 * Not specifying `F`, `G`, or any of the `R` flags will result in a 302 Found
+
+## Examples
+
+RewriteCond
