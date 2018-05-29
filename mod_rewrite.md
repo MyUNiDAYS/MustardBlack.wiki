@@ -31,7 +31,7 @@ Valid values for `[flags]` are
 `RewriteRule <pattern> <output> [flag1,flag2]`
 
 `<pattern>` is a .NET regex to match against the request_uri/path from the requested url
-`<output>` depends on the flags used, usually for a redirect this is the path or full url to redirect to
+`<output>` depends on the flags used, usually for a redirect this is the path or full url to redirect to. If `output` is only a path/querystring, e.g. `/some/path?foo=bar` then the redirect will include the Scheme, Host and Port from the original request.
 
 `Output` can reference capture groups from its own pattern and preceeding RewriteConds.
 Use `%1, %2, %3...` to reference RewriteCond capture groups.
