@@ -37,11 +37,15 @@ Valid values for `[flags]` are
 * `F` and/or `forbidden` - Respond with 403 Forbidden
 * `G` and/or `gone` - Respond with 410 Gone
 * `NC` and/or `nocase` - Make the pattern regex case insensitive
-* `QSA` and/or `qsappend` - Merge the request querystring with the response/redirect querystring. Request parameters will overwrite response ones
+* `QSA` and/or `qsappend` - Merge the request querystring with the response/redirect querystring. Request parameters will overwrite response ones.
 * `R=301` and/or `permanent` - Redirect to the `<output>` with a 301 Moved Permanently
 * `R=303` and/or `seeother` - Redirect to the `<output>` with a 303 see Other
 * `R=307` and/or `temporary` - Redirect to the `<output>` with a 307 Temporarily Moved
 * Not specifying `F`, `G`, or any of the `R` flags will result in a 302 Found
+
+## Tips: Querystrings
+
+By default, request querystrings are appended to response urls. This doesn't happen if the response url already has a querystring on it. To merge the request querstring with the response querystring, use the `QSA` flag. To prevent the default appending, add a `QSD` flag
 
 ## Examples
 
