@@ -32,6 +32,10 @@ Valid values for `[flags]` are
 `<pattern>` is a .NET regex to match against the request_uri/path from the requested url
 `<output>` depends on the flags used, usually for a redirect this is the path or full url to redirect to
 
+`Output` can reference capture groups from its own pattern and preceeding RewriteConds.
+Use `%1, %2, %3...` to reference RewriteCond capture groups.
+Use `$1, $2, $3...` to reference RewriteRule pattern capture groups
+
 Valid values for `[flags]` are
 
 * `F` and/or `forbidden` - Respond with 403 Forbidden
@@ -49,4 +53,9 @@ By default, request querystrings are appended to response urls. This doesn't hap
 
 ## Examples
 
-RewriteCond
+```
+RewriteCond %{HTTP_HOST} ^www\.mydomain\.(com|co\.uk)$
+RewriteRule some/path www.myotherdomain.%1
+
+
+```
