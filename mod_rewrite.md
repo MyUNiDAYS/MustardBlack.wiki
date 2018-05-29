@@ -8,6 +8,7 @@ This implementation is a subset of functionality provided by mod_rewrite and isa
 
 * The RewriteRule `L` flag is always on, if a RewriteRule matches, the response is issued and no more rules are evaluated for that request. This makes Chanining, Skipping and Nexting unavailable.
 * The RewriteRule `NE` flag is always on, special characters are not especially escaped
+* `RewriteEngine on` this is implicit, and `RewriteEngine off` is not supported
 
 ## RewriteCond
 
