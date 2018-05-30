@@ -45,7 +45,7 @@ Case insensitivity has been turned back on, because its not present in the 2nd R
 
 Valid values for `[flags]` are
 
-* `nc` and/or `nocase` - makes the <pattern> case insensitive
+* `nc` and/or `nocase` - makes the `<pattern>` case insensitive
 
 ## RewriteRule
 
