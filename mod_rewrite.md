@@ -18,7 +18,9 @@ This implementation is a subset of functionality provided by mod_rewrite and isa
 `[Flags]` can take any of the following values
 
 * `nc` and/or `nocase` - makes all the following (i.e. below) rules and conditions case insensitive
-* `R=xxx` where `xxx` is any http status code, sets the default response statuscode
+* `R=301` and/or `permanent` - Sets the default response statuscode to 301 Moved Permanently
+* `R=303` and/or `seeother` - Sets the default response statuscode to 303 see Other
+* `R=307` and/or `temporary` - Sets the default response statuscode to 307 Temporarily Moved
 
 ## RewriteCond
 
