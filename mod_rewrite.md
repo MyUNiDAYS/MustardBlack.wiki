@@ -9,7 +9,7 @@ This implementation is a subset of functionality provided by mod_rewrite and isa
 * The RewriteRule `L` flag is always on, if a RewriteRule matches, the response is issued and no more rules are evaluated for that request. This makes Chanining, Skipping and Nexting unavailable.
 * The RewriteRule `NE` flag is always on, special characters are not especially escaped
 * `RewriteEngine on` this is implicit, and `RewriteEngine off` is not supported
-* `RewriteOptions` supports global case insensitvity
+* `RewriteOptions` supports additional options
 
 ## RewriteOptions
 
@@ -18,6 +18,7 @@ This implementation is a subset of functionality provided by mod_rewrite and isa
 `[Flags]` can take any of the following values
 
 * `nc` and/or `nocase` - makes all the following (i.e. below) rules and conditions case insensitive
+* `R=xxx` where `xxx` is any http status code, sets the default response statuscode
 
 ## RewriteCond
 
