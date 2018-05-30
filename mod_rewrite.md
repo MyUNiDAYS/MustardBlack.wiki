@@ -13,9 +13,9 @@ This implementation is a subset of functionality provided by mod_rewrite and isa
 
 ## RewriteOptions
 
-`RewriteOptions flag1 flag2`
+`RewriteOptions option1 option2`
 
-`Flags` can take any of the following values
+`options` can take any of the following values
 
 * `nc` and/or `nocase` - makes all the  rules and conditions case insensitive
 * `R=301` and/or `permanent` - Sets the default response statuscode to 301 Moved Permanently
