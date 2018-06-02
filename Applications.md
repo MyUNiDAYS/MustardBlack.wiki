@@ -3,23 +3,23 @@ Applications are the container within a MustardBlack project which hold all the 
 For typical usages, you probably want just a single Application:
 
 ```
-	public class ExampleApplication : ApplicationBase
+public class ExampleApplication : ApplicationBase
+{
+	public ExampleApplication(IContainer container) : base(container)
 	{
-		public ExampleApplication(IContainer container) : base(container)
-		{
-		}
-
-		public override Type DefaultErrorHandler { get; }
-		public override bool CanServe(IRequest request)
-		{
-			throw new NotImplementedException();
-		}
-
-		protected override void Configure()
-		{
-			throw new NotImplementedException();
-		}
 	}
+
+	public override Type DefaultErrorHandler { get; }
+	public override bool CanServe(IRequest request)
+	{
+		throw new NotImplementedException();
+	}
+
+	protected override void Configure()
+	{
+		throw new NotImplementedException();
+	}
+}
 ```
 
 There are three things to implement...
@@ -33,11 +33,18 @@ This defines the type for the [Handler](Handlers) in your application which [han
 This is a very crude routing mechanism for when your project contains multiple Applications. If you only have a single application, then this wants to `return true`.
 If you have multiple applications, you need to write logic for both.
 
-Two applications may have `CanServe` implemented like this:
+Two Applications in the same project may have `CanServe` implemented like this, for example:
 
 ```
 public override bool CanServe(IRequest request)
-		{
-			throw new NotImplementedException();
-		}
+{
+	return request.Url.Port == 80 || request.Url.Port == 443;
+}
+
+...
+
+public override bool CanServe(IRequest request)
+{
+	return request.Url.Port == 8080;
+}
 ```
