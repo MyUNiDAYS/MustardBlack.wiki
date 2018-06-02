@@ -1,10 +1,10 @@
 # Handler Overview
 
-Handlers are the equivalent to MVC Controllers, except they (typically) only handle a single URL, rather than containing many MVC Actions for many URLs.
+Handlers are the equivalent to ASP.NET MVC Controllers, except they (typically) only handle a single URL, rather than containing many Actions for many URLs.
 
 Handlers must implement `IHandler`, although you almost certainly want to implement the abstract `Handler` class, as it provides helpful base methods for resolving Views and other typical Handler responses.
 
-Implementations of `IHandler` are automatically discovered and wired up. As with most classes, they should be `sealed` and `internal` unless otherwise required.
+Implementations of `IHandler` are automatically discovered and wired up.
 
 ```C#
 sealed class ExampleHandler : Handler
@@ -24,7 +24,7 @@ Handlers respond to (handle) requests by having public methods on them, named in
 ```C#
 public async Task<IResult> Get()
 {
-    var thing = await this.thingRepository.GetThing()
+    var thing = await this.thingRepository.GetThing();
     return View("ViewThing", thing);
 }
 ```
@@ -40,4 +40,4 @@ public IResult Get()
 }
 ```
 
-See `MustardBlack.ViewEngines.Razor.RazorViewLocator` for more on how `.cshtml`s are found.
+See [Views](Views) for more on advanced view functionality
