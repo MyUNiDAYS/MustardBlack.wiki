@@ -24,6 +24,20 @@ For typical usages, you probably want just a single Application:
 
 There are three things to implement...
 
-## DefaultErrorHandler
+## Type DefaultErrorHandler
 
-This defines the type for the [Handler](Handlers) in your application which [handles errors](Error-Handling). It should implement `IDefaultErrorHandler`
+This defines the type for the [Handler](Handlers) in your application which [handles errors](Error-Handling). It should implement `IDefaultErrorHandler`. This is used by MustardBlack in catastrophe scenarios where some misconfiguration or other exception has occurred and all that can be done to recover the experience for the user is to handle the request as an Internal Server Error.
+
+## bool CanServe(IRequest request)
+
+This is a very crude routing mechanism for when your project contains multiple Applications. If you only have a single application, then this wants to `return true`.
+If you have multiple applications, you need to write logic for both.
+
+Two applications may have `CanServe` implemented like this:
+
+```
+public override bool CanServe(IRequest request)
+		{
+			throw new NotImplementedException();
+		}
+```
