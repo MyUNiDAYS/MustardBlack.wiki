@@ -23,13 +23,14 @@ The inheritance of `AreaRegistrationBase` for your [Area Registration](Areas) wi
 
 # Preprocessing and Budling
 
-## CSS
-
-Mustardblack currently uses dotLESS for css preprocessing.
+Mustardblack currently uses dotLESS for CSS preprocessing and YUI.NET for javascript.
+Both of these need upgrading, send us a PR!
 
 All .css and .less files under the `assets/styles` folder of each [Area](Areas) will get combined (appended) together in the order described below, and then processed as a whole. The output of this is what request to `/area-name.css` will return.
 
-Preprocessing is done on the fly, as requests to `/area-name.css` are made. This means you don't need any `grunt watch` style file-watching going on to re-process. Changes made to any less/css are immediately reflected upon a page refresh.
+All .js files under the `assets/scripts` folder of each [Area](Areas) will get combined (appended) together in the order described below, and then processed as a whole. The output of this is what request to `/area-name.js` will return.
+
+Preprocessing is done on the fly, as requests to `/area-name.css/js` are made. This means you don't need any `grunt watch` style file-watching going on to re-process. Changes made to any less/css/js are immediately reflected upon a page refresh.
 
 The files are combined (appended) in depth-first, alphanumeric order by filename. So given the folder/file structure below:
 
