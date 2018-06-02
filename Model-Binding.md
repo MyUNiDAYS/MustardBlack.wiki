@@ -2,7 +2,7 @@
 
 # Model Binding
 
-Unlike MVC, a Handler method will never fail to execute because of a binding failure. Handler method parameters will be defaulted if they cannot be bound.
+Unlike ASP.NET MVC, a Handler method will never fail to execute because of a binding failure. Handler method parameters will be defaulted if they cannot be bound.
 Given this handler:
 
 ```C#
@@ -20,9 +20,9 @@ Visiting `/some/path/true` results in `boolean` being set to `true`.
 
 Visiting `/some/path/foo` results in `boolean` being defaulted to `false`.
 
-When parameters fail to bind, the error is reported through the `IRequest.State` property (similar to MVC's `ModelState`).
+When parameters fail to bind, the error is reported through the `IRequest.State` property (similar to ASP.NET MVC's `ModelState`).
 
-To access the Request's `State`, take an `IRequest` parameter, or access it through `this.Context.Request`:
+To access the Request's `State`, take an `IRequest` parameter, or access it through `this.Context.Request.State`:
 
 
 ```C#
@@ -30,7 +30,7 @@ public IResult Get(IRequest request, bool boolean)
 {
     if(!request.State.IsValid)
     {
-        // we failed to bind something (or validate, see below)
+        // we failed to bind something (or validate)
         // request.State.Errors contains what went wrong
     }
 }
