@@ -48,3 +48,7 @@ public override bool CanServe(IRequest request)
 	return request.Url.Port == 8080;
 }
 ```
+
+## void Configure()
+
+This is where all the configuration for your Application needs to happen. Here you will define the [Areas](Areas) in your application, any [Authentication Mechanisms](Authentication-and-Authorization) and the [Pipeline Operators](Pipeline-Operators) to run for each request.
