@@ -19,7 +19,7 @@ namespace ExampleProject.Areas.Main
 
 Unless you want to do any custom route registrations, you dont need to any more code in the AreaRegistration than shown above.
 
-You do need to register your area with the [Container](NanoIoC) inside your `IApplication`'s `Configure()` method, like this:
+You do need to register your area inside your `IApplication`'s `Configure()` method, like this:
 
 ```
 protected override void Configure()
