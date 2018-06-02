@@ -27,3 +27,5 @@ protected override void Configure()
 	this.RegisterArea<MainAreaRegistration>();
 }
 ```
+
+The order of `RegisterArea<T>()` calls here is important, as the [Routing](Routing) for the [Handlers](Handlers) inside the areas will be performed in the defined order.
