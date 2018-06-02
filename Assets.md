@@ -21,7 +21,7 @@ To include styles and scripts within your page, use this syntax:
 
 The inheritance of `AreaRegistrationBase` for your [Area Registration](Areas) will automatically wire up handlers for these two js and css paths.
 
-# Preprocessing and Budling
+# Preprocessing and Bundling
 
 Mustardblack currently uses dotLESS for CSS preprocessing and YUI.NET for javascript.
 Both of these need upgrading, send us a PR!
