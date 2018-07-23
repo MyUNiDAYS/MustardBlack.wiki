@@ -2,7 +2,7 @@ Welcome to the MustardBlack wiki!
 
 ## Getting Started
 
-* [Applications]
+[Applications]
 * [Areas]
 * [Assets]
 * [Error-Handling]
