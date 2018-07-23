@@ -6,9 +6,9 @@ Welcome to the MustardBlack wiki!
 * [Areas](Areas)
 * [Assets](Assets)
 * [Handlers](Handlers)
-* [Handler-Results](Handler Results)
-* [Model-Binding](Model Binding)
-* [PipelineOperators](Pipeline Operators)
+* [Handler Results](Handler-Results)
+* [Model Binding](Model-Binding)
+* [Pipeline Operators](Pipeline-Operators)
 * [Routing](Routing)
 * [Views](Views)
 
