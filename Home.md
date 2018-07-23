@@ -14,8 +14,8 @@ Welcome to the MustardBlack wiki!
 
 ## More advanced topics
 
-* [Authentication-and-Authorization]
-* [Error-Handling](Error-Handling)
+* [Authentication and Authorization](Authentication-and-Authorization)
+* [Error Handling](Error-Handling)
 * [mod_rewrite]
 
 ## Changelog
