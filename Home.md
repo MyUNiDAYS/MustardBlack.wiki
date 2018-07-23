@@ -8,7 +8,7 @@ Welcome to the MustardBlack wiki!
 * [Handlers](Handlers)
 * [Handler Results](Handler-Results)
 * [Model Binding](Model-Binding)
-* [Pipeline Operators](Pipeline-Operators)
+* [Pipeline Operators](PipelineOperators)
 * [Routing](Routing)
 * [Views](Views)
 
