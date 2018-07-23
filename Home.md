@@ -16,7 +16,7 @@ Welcome to the MustardBlack wiki!
 
 * [Authentication and Authorization](Authentication-and-Authorization)
 * [Error Handling](Error-Handling)
-* [mod_rewrite]
+* [mod_rewrite](mod_rewrite)
 
 ## Changelog
 
