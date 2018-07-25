@@ -71,4 +71,4 @@ Allowing you to separate out your styles logically.
 ## Images and other static assets
 
 In development mode, images and other static assets can be access via the example path `/assets/<area-name>/path/to/asset`.
-Paths are case sensitive, and must be lowercase. This is because MustardBlack is intended to be hosted behind a CDN, which is probably case sensitive.
+Paths are case sensitive, and must be lowercase. This is because MustardBlack is intended to be hosted behind a CDN, which is probably case sensitive. Forcing lowercase is an extreme solution but currently protects against path and casing typos. PRs for better solutions welcome.
