@@ -12,6 +12,8 @@ Assets need to live in following folder structure:
 
 Assets are specific to each area, if different parts of your [Application](Applications) do not need different styles and scripts (broadly speaking, we don't mean page-specific here) then you only need a single [Area](Areas).
 
+# Styles and Scripts
+
 To include styles and scripts within your page, use this syntax:
 
 ```
@@ -21,7 +23,7 @@ To include styles and scripts within your page, use this syntax:
 
 The inheritance of `AreaRegistrationBase` for your [Area Registration](Areas) will automatically wire up handlers for these two js and css paths.
 
-# Preprocessing and Bundling
+## Preprocessing and Bundling
 
 Mustardblack currently uses dotLESS for CSS preprocessing and YUI.NET for javascript.
 Both of these need upgrading, send us a PR!
@@ -65,3 +67,8 @@ This is useful for making folder structures like this:
 ```
 
 Allowing you to separate out your styles logically.
+
+## Images and other static assets
+
+In development mode, images and other static assets can be access via the example path `/assets/<area-name>/path/to/asset`.
+Paths are case sensitive, and must be lowercase. This is because MustardBlack is intended to be hosted behind a CDN, which is probably case sensitive.
