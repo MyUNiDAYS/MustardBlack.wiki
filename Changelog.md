@@ -1,7 +1,7 @@
 # 0.2.0
-* Fixed Issue #1
-* Fixed Issue #4
-* Fixed Issue #6
+* Fixed #1
+* Fixed #4
+* Fixed #6
 * Renamed IPreHandlerExecutionPipelineOperator to IPreResultPipelineOperator
 * Renamed IPostHandlerExecutionPipelineOperator to IPostResultPipelineOperator
 
