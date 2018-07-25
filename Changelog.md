@@ -1,3 +1,7 @@
+# 0.4.44
+
+* Added AreaStaticAssetHandler
+
 # 0.2.0
 * Fixed #1
 * Fixed #4
