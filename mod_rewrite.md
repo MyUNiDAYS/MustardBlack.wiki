@@ -47,6 +47,8 @@ Valid values for `[flags]` are
 
 * `nc` and/or `nocase` - makes the `<pattern>` case insensitive
 
+You can prefix the pattern string with a `!` character (exclamation mark) to negate the result of the condition
+
 ## RewriteRule
 
 `RewriteRule <pattern> <output> [flag1,flag2]`
@@ -79,5 +81,6 @@ By default, request querystrings are appended to response urls. This doesn't hap
 RewriteCond %{HTTP_HOST} ^www\.mydomain\.(com|co\.uk)$
 RewriteRule some/path www.myotherdomain.%1
 
-
+RewriteCond %{REQUEST_URI} !^.*/foo/.*$ 
+RewriteRule ^([^\/]+\.html)$ /foo/$1 [R=301]
 ```
