@@ -1,6 +1,24 @@
+# 0.10
+
+* Removed `HtmlHelper` and `UrlHelper`, extension methods should move from these to `RazorViewPage`, so `Html.Lol()` and `Url.Lol()` become `this.Lol()`.
+
+Useful things that were on Html/UrlHelper were/are, and have moved to:
+
+```
+this.Html.ContextItems -> this.PipelineContext.Items
+this.Url.RequestUrl -> this.PipelineContext.Request.Url
+this.Html.RequestUrl -> this.PipelineContext.Request.Url  
+this.Html.ViewData -> this.ViewData
+this.Html.ViewResult -> this.ViewResult
+this.Html.Raw -> this.Raw
+this.Html.HtmlEncode -> this.HtmlEncoder.Encode
+this.Url.Encode -> System.Net.WebUtility.UrlEncode
+
+```
+
 # 0.9
 
-* Updated to .NET 4.7.1
+* Updated to .NET 4.7.2
 * Updated from `System.Web.Razor` to `Microsoft.AspNetCore.Razor`
 * Updated to Serilog 2.x
 * Updated to Newtonsoft.Json 11.x
