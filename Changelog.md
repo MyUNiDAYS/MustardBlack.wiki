@@ -1,3 +1,7 @@
+# 0.11
+* Updated core libs to netstandard2.0
+* split out Less, Sass and YUI into separate assemblies, you'll need to register your `ICssPreprocessor` and `IJavascriptCompressor` of choice into your container yourself
+
 # 0.10
 
 * Removed `HtmlHelper` and `UrlHelper`, extension methods should move from these to `RazorViewPage`, so `Html.Lol()` and `Url.Lol()` become `this.Lol()`.
