@@ -26,11 +26,10 @@ The inheritance of `AreaRegistrationBase` for your [Area Registration](Areas) wi
 ## Preprocessing and Bundling
 
 Mustardblack currently uses dotLESS and/or libsass for CSS preprocessing and YUI.NET for javascript.
-Both of these need upgrading, send us a PR!
 
 All .css and .less/.sass files under the `assets/styles` folder of each [Area](Areas) will get combined (appended) together in the order described below, and then processed as a whole. The output of this is what request to `/area-name.css` will return.
 
-Register either `LessCssPreprocessor` or `SassCssPreprocessor` in the container depending on your wild desires.
+Register either `LessCssPreprocessor` or `SassCssPreprocessor` in the container depending on your wild desires. If you want to control how css is bundled differently per-Area within a single Application, replace the implementation of `IAreaCssPreprocessorFinder` in the container with one of your own.
 
 All .js files under the `assets/scripts` folder of each [Area](Areas) will get combined (appended) together in the order described below, and then processed as a whole. The output of this is what request to `/area-name.js` will return.
 
