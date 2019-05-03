@@ -1,7 +1,7 @@
 Welcome to the MustardBlack wiki!
 
 MustardBlack is a web application framework that follows the [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) pattern.  
-MustardBlack gives complete control of the [request handling pipeline](pipeline-mb.jpg), which offers an alternative to the [Microsoft ASP.NET MVC application framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/lifecycle-of-an-aspnet-mvc-5-application/_static/lifecycle-of-an-aspnet-mvc-5-application1.pdf).
+MustardBlack gives complete control of the request handling pipeline (_everything between the HTTP Request and the HTTP response_), which offers an alternative to the [Microsoft ASP.NET MVC application framework](https://docs.microsoft.com/en-us/aspnet/mvc/overview/getting-started/lifecycle-of-an-aspnet-mvc-5-application/_static/lifecycle-of-an-aspnet-mvc-5-application1.pdf).
 
 
 ## Getting Started
