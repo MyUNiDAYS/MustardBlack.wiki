@@ -1,4 +1,4 @@
-Refer to the [example AspNet application](https://github.com/MyUNiDAYS/MustardBlack/blob/master/src/MustardBlack.Example.AspNet/Web.config)
+Refer to the [example AspNet application](https://github.com/MyUNiDAYS/MustardBlack/blob/master/src/MustardBlack.Example.AspNet)
 for a fully working example web application.   
 Build the project, then within IIS manager, add a new website, set the physical path to the project folder (the folder containing web.config) and browse the website. 
 
